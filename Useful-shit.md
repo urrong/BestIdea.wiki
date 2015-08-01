@@ -1,1 +1,0 @@
-[Pusher + SendGrid awesome](https://blog.pusher.com/smart-notifications-with-pusher-and-sendgrid/)
